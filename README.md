@@ -4,6 +4,7 @@ A free community collection of presets for **LightCraft by ArtCraft**.
 
 ## Project guides
 
+- [Welcome](WELCOME.md)
 - [Preset catalog](PRESETS.md)
 - [Changelog](CHANGELOG.md)
 - [Contributing](CONTRIBUTING.md)
