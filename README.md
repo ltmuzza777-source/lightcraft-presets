@@ -10,6 +10,10 @@ It contains 631 presets from five source collections, with Lightroom files and L
 
 Each collection keeps its own upstream license; there is no single license for the whole bundle. Read LICENSES.md and the full notices in THIRD_PARTY_LICENSES/ inside the archive before reusing or redistributing files.
 
+## Optional tools
+
+[Segment Anything 3 (SAM 3) on Hugging Face](https://huggingface.co/facebook/sam3) is an optional AI segmentation resource. This repository links to the model page; it does not include SAM 3 weights.
+
 ## Contributing
 
 Pull requests are welcome. Only submit presets or LUTs you created or have permission to share. Include the creator, source, license, and LightCraft version if known. Keep any existing copyright and license notices.
