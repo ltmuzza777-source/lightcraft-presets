@@ -12,7 +12,17 @@ Each collection keeps its own upstream license; there is no single license for t
 
 ## Optional tools
 
-[Segment Anything 3 (SAM 3) on Hugging Face](https://huggingface.co/facebook/sam3) is an optional AI segmentation resource. This repository links to the model page; it does not include SAM 3 weights.
+### SAM 3 image segmentation
+
+[Open the official SAM 3 page on Hugging Face](https://huggingface.co/facebook/sam3).
+
+To get the model files:
+
+1. Sign in to Hugging Face or create an account.
+2. Review and accept the access conditions; the page may ask you to request access.
+3. After access is granted, open **Files and versions** and download the needed files. The model files commonly used with this setup are `vocab.json`, `merges.txt`, and the `.safetensors` weights (about 3.4 GB total). Approval time varies; it may take minutes to hours.
+
+Hugging Face currently says access requires agreeing to share your Hugging Face account information with Meta. Check the model page for the current terms, files, and sizes. This repository links to SAM 3 but does not host or redistribute its weights.
 
 ## Contributing
 
