@@ -1,15 +1,19 @@
 # LightCraft Presets
 
-A free collection of presets for **LightCraft by ArtCraft**, with community contributions.
+A free community collection of presets for **LightCraft by ArtCraft**.
 
-## Presets
+## Download
 
-The first bundle from the repository maintainer is coming soon. Presets will be organized and documented here as they are added.
+Get the [first curated bundle (v1.0.0)](https://github.com/ltmuzza777-source/lightcraft-presets/releases/download/v1.0.0/lightcraft-free-presets-v1.0.0.zip).
+
+It contains 631 presets from five source collections, with Lightroom files and LightCraft-native conversions, plus 408 LUTs from seven source collections. Ten collections without redistribution licenses and one with unclear terms were excluded.
+
+Each collection keeps its own upstream license; there is no single license for the whole bundle. Read LICENSES.md and the full notices in THIRD_PARTY_LICENSES/ inside the archive before reusing or redistributing files.
 
 ## Contributing
 
-Community contributions are welcome via pull request. Please include a preset name, a short description, the LightCraft version used (if known), and a preview image (if available). Only submit presets you created or have permission to share.
+Pull requests are welcome. Only submit presets or LUTs you created or have permission to share. Include the creator, source, license, and LightCraft version if known. Keep any existing copyright and license notices.
 
 ## License
 
-A license will be added after the initial preset bundle is reviewed. Until then, the repository does not grant permission to reuse or redistribute its files.
+There is no blanket license for this repository. New contributions need clear license terms before they are added.
