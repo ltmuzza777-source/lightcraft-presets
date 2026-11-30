@@ -28,6 +28,10 @@ Hugging Face currently says access requires agreeing to share your Hugging Face 
 
 Pull requests are welcome. Only submit presets or LUTs you created or have permission to share. Include the creator, source, license, and LightCraft version if known. Keep any existing copyright and license notices.
 
+## Security
+
+The maintainer reports that MiniMax Code scanned the original submitted preset bundle for viruses. See [SECURITY.md](./SECURITY.md) for details.
+
 ## Contributors
 
 See [CONTRIBUTORS.md](./CONTRIBUTORS.md) for the project maintainer and AI assistance acknowledgements.
