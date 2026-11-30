@@ -1,0 +1,33 @@
+name: Preset or LUT request
+description: Suggest a preset style or collection for the project
+title: "[Request]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Please suggest a style or look, not files copied from a pack that does not allow redistribution."
+  - type: input
+    id: style
+    attributes:
+      label: What look or style are you interested in?
+      placeholder: "For example, soft black and white"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should the preset do?
+      description: Include the effect or controls you care about.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: LightCraft version
+      description: Optional
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Rights and licensing
+      options:
+        - label: I understand that suggested files can only be added when redistribution is allowed.
+          required: true
