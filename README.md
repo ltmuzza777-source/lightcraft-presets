@@ -2,6 +2,15 @@
 
 A free community collection of presets for **LightCraft by ArtCraft**.
 
+## Project guides
+
+- [Preset catalog](PRESETS.md)
+- [Contributing](CONTRIBUTING.md)
+- [License overview](LICENSES.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security notes](SECURITY.md)
+- [Contributor acknowledgements](CONTRIBUTORS.md)
+
 ## Download
 
 Get the [first curated bundle (v1.0.0)](https://github.com/ltmuzza777-source/lightcraft-presets/releases/download/v1.0.0/lightcraft-free-presets-v1.0.0.zip).
