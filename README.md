@@ -11,6 +11,10 @@ A free community collection of presets for **LightCraft by ArtCraft**.
 - [Security notes](SECURITY.md)
 - [Contributor acknowledgements](CONTRIBUTORS.md)
 
+## Install
+
+Follow the [illustrated install guide](docs/INSTALL.md): download the ZIP, import it from LightCraft without extracting it, then open **Window → Profile Browser**.
+
 ## Download
 
 Get the [first curated bundle (v1.0.0)](https://github.com/ltmuzza777-source/lightcraft-presets/releases/download/v1.0.0/lightcraft-free-presets-v1.0.0.zip).
