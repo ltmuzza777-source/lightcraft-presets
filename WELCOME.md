@@ -2,6 +2,16 @@
 
 Thanks for stopping by! This is a free, community-run collection of presets and LUTs for **LightCraft by ArtCraft**. Whether you're brand new to editing or just after a fresh look, you're welcome here.
 
+## Free editor, free presets
+
+LightCraft is a free, open-source photo editor with no account, no subscription, and no paywall. So why should great-looking presets cost money? Here you can grab hundreds of ready-made looks and start editing like a pro in minutes, at no cost.
+
+- Download the bundle.
+- Import it into LightCraft.
+- Click a look, tweak it, and make it yours.
+
+That's it. Free editor, free looks, your photos.
+
 ## Who this is for
 
 - People who use LightCraft and want ready-made looks to start from.
