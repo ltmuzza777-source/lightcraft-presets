@@ -7,6 +7,6 @@
 ## AI assistance
 
 - **OpenAI Codex** — assisted with repository setup, license review, release packaging, and documentation.
-- **MiniMax Code** — AI coding assistant, acknowledged by the project maintainer.
+- **MiniMax Code** — AI coding assistant, credited by the maintainer; the maintainer reports using it to scan the original preset bundle for viruses.
 
 These acknowledgements credit AI tools; they are not GitHub account collaborators. GitHub's contributor list reflects commits made by GitHub accounts.
